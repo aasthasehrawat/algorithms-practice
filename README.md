@@ -22,6 +22,11 @@ The problems are the ones that keep coming up in real systems rather than the on
 | [union_find](python/union_find.py) | Path compression and union by size over a thousand nodes |
 | [dijkstra](python/dijkstra.py) | The cheaper indirect route, and a negative edge rejected |
 | [trie](python/trie.py) | Prefixes, complete words only, and a bounded walk |
+| [csv_line](python/csv_line.py) | Quoted commas, doubled quotes, and an unterminated field |
+| [utf8_truncate](python/utf8_truncate.py) | Cuts to a byte budget without splitting a codepoint |
+| [retry_after](python/retry_after.py) | Both header forms, delay or date, past dates clamp to zero |
+| [base62](python/base62.py) | Short ids that round trip across the range |
+| [parse_duration](python/parse_duration.py) | "1h30m" to seconds, out-of-order units refused |
 
 ## TypeScript
 
@@ -34,6 +39,9 @@ The problems are the ones that keep coming up in real systems rather than the on
 | [debounce](typescript/debounce.ts) | One call per burst, plus cancel and flush |
 | [deep_equal](typescript/deep_equal.ts) | Nested values, dates and NaN |
 | [priority_queue](typescript/priority_queue.ts) | Binary heap order, ties, and pops after the heap empties |
+| [ttl_cache](typescript/ttl_cache.ts) | Expiry on a fake clock, plus the oldest-key eviction at the limit |
+| [batcher](typescript/batcher.ts) | One load per tick, duplicate keys shared, a failed load rejects the batch |
+| [stable_stringify](typescript/stable_stringify.ts) | Same string for equal values whatever the key order |
 
 ## Running them
 
