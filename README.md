@@ -29,6 +29,7 @@ The problems are the ones that keep coming up in real systems rather than the on
 | [parse_duration](python/parse_duration.py) | "1h30m" to seconds, out-of-order units refused |
 | [snowflake](python/snowflake.py) | Time-ordered ids, sequence rollover, a clock that goes backwards |
 | [cidr](python/cidr.py) | Membership, family mismatch, and the longest prefix that matches |
+| [pagination](python/pagination.py) | Limit and offset from query strings, clamped rather than trusted |
 
 ## TypeScript
 
@@ -47,6 +48,7 @@ The problems are the ones that keep coming up in real systems rather than the on
 | [async_queue](typescript/async_queue.ts) | Never more than n at once, a failure frees its slot, onIdle drains |
 | [single_flight](typescript/single_flight.ts) | Concurrent calls share one load, a rejection reaches every waiter and is not cached |
 | [http_range](typescript/http_range.ts) | Suffix and open-ended ranges, clamping at the end, 416 past it |
+| [content_type](typescript/content_type.ts) | Media type and parameters, quoted values, escaped quotes |
 
 ## Running them
 
