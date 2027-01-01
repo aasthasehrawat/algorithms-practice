@@ -27,6 +27,7 @@ The problems are the ones that keep coming up in real systems rather than the on
 | [retry_after](python/retry_after.py) | Both header forms, delay or date, past dates clamp to zero |
 | [base62](python/base62.py) | Short ids that round trip across the range |
 | [parse_duration](python/parse_duration.py) | "1h30m" to seconds, out-of-order units refused |
+| [snowflake](python/snowflake.py) | Time-ordered ids, sequence rollover, a clock that goes backwards |
 
 ## TypeScript
 
@@ -42,6 +43,8 @@ The problems are the ones that keep coming up in real systems rather than the on
 | [ttl_cache](typescript/ttl_cache.ts) | Expiry on a fake clock, plus the oldest-key eviction at the limit |
 | [batcher](typescript/batcher.ts) | One load per tick, duplicate keys shared, a failed load rejects the batch |
 | [stable_stringify](typescript/stable_stringify.ts) | Same string for equal values whatever the key order |
+| [async_queue](typescript/async_queue.ts) | Never more than n at once, a failure frees its slot, onIdle drains |
+| [single_flight](typescript/single_flight.ts) | Concurrent calls share one load, a rejection reaches every waiter and is not cached |
 
 ## Running them
 
