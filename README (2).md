@@ -31,6 +31,8 @@ The problems are the ones that keep coming up in real systems rather than the on
 | [cidr](python/cidr.py) | Membership, family mismatch, and the longest prefix that matches |
 | [pagination](python/pagination.py) | Limit and offset from query strings, clamped rather than trusted |
 | [semver](python/semver.py) | The spec's ordering, prerelease before release, build ignored |
+| [url_query](python/url_query.py) | Repeated keys, a key with no value, escaping that round trips |
+| [backoff_jitter](python/backoff_jitter.py) | Full and equal jitter, the cap, and the same seed giving the same delays |
 
 ## TypeScript
 
@@ -51,6 +53,7 @@ The problems are the ones that keep coming up in real systems rather than the on
 | [http_range](typescript/http_range.ts) | Suffix and open-ended ranges, clamping at the end, 416 past it |
 | [content_type](typescript/content_type.ts) | Media type and parameters, quoted values, escaped quotes |
 | [json_pointer](typescript/json_pointer.ts) | RFC 6901 walks, escaped tokens, index rules |
+| [mutex](typescript/mutex.ts) | One holder, waiters in order, a timeout, and a double release that frees nothing |
 
 ## Running them
 
